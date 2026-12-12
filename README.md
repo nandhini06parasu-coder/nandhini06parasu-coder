@@ -15,3 +15,15 @@
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
+
+<h2 align="center">👾 My Contribution Graph</h2>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/nandhini06parasu-coder/nandhini06parasu-coder/output/pacman-contribution-graph-dark.svg">
+    <img alt="Pac-Man Contribution Graph"
+      src="https://raw.githubusercontent.com/nandhini06parasu-coder/nandhini06parasu-coder/output/pacman-contribution-graph.svg"
+      width="100%">
+  </picture>
+</p>
