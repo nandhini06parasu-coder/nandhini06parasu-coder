@@ -27,3 +27,13 @@
       width="100%">
   </picture>
 </p>
+
+<h2 align="center">👾 My GitHub Contribution Graph</h2>
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/nandhini06parasu-coder/nandhini06parasu-coder/output/pacman-contribution-graph.svg"
+    alt="Pac-Man Contribution Animation"
+    width="100%"
+  />
+</p>
